@@ -1,0 +1,4 @@
+Welcome to the MENTAL_frontend wiki!
+
+## Resources
+[JS Checkerboard](https://codepen.io/odran037/pen/wMzbaj)
