@@ -6,18 +6,17 @@ Welcome to the MENTAL_frontend wiki!
 [Letter Grid](https://codepen.io/robinselmer/pen/ZOjzyK)<br>
 
 
-## Week 2
-HTML: div for each letter; (Sara + Sebastian)
+## Week 2 (Feb 4 - 10)
+HTML: div for each letter; (Sara + Sebastian)<br>
+CSS: CSS-grid; (Lucas + Nykan)<br>
+JS: adding/removing classes on time-based function; (Steven + Chris)
 
-CSS: CSS-grid; (Lucas + Nykan)
-JS: adding/removing classes on time-based function; (Steven
-
-## Week 3
+## Week 3 (Feb 11 - 17)
 Communicate with backend.
 
-## Week 4
+## Week 4 (Feb 18 - 24)
 cool stuff: emojis, predictive words
 
-## Week 5
+## Week 5 (Feb 25 - Mar 3)
 Test it out
 
