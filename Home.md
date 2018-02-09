@@ -1,9 +1,9 @@
 Welcome to the MENTAL_frontend wiki!
 
 ## Resources
-[JS Checkerboard](https://codepen.io/odran037/pen/wMzbaj)
-[CSS-grid](https://codepen.io/rachelandrew/pen/BNXyQa)
-[Letter Grid](https://codepen.io/robinselmer/pen/ZOjzyK)
+[JS Checkerboard](https://codepen.io/odran037/pen/wMzbaj)<br>
+[CSS-grid](https://codepen.io/rachelandrew/pen/BNXyQa)<br>
+[Letter Grid](https://codepen.io/robinselmer/pen/ZOjzyK)<br>
 
 
 ## Week 2
