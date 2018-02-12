@@ -7,12 +7,13 @@ Welcome to the MENTAL_frontend wiki!
 
 
 ## Week 2 (Feb 4 - 10)
-HTML: div for each letter; (Sara + Sebastian)<br>
-CSS: CSS-grid; (Lucas + Nykan)<br>
-JS: adding/removing classes on time-based function; (Steven + Chris)
+HTML: div for each letter + emoji grid. (Sara + Sebastian)<br>
+CSS: CSS-grid. (Lucas + Nykan)<br>
+JS: adding/removing classes on time-based function. (Steven + Chris)
 
 ## Week 3 (Feb 11 - 17)
-Communicate with backend.
+Communicate with backend.<br>
+Landing page.
 
 ## Week 4 (Feb 18 - 24)
 cool stuff: emojis, predictive words
